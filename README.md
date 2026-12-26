@@ -5,13 +5,13 @@ Quelles gares d'Île-de-France sont les plus chargées, et qu'est-ce qui change 
 <!-- Quand le tableau de bord est prêt, enlève cette ligne et la suivante :
 ![Tableau de bord](images/dashboard.png) -->
 
-**Projet en cours.** Python · Pandas · SQL · Power BI
+Python · Pandas · SQL · Power BI
 
 ## Résultats
 
-- À compléter : conclusion 1, avec un chiffre
-- À compléter : conclusion 2, avec un chiffre
-- À compléter : conclusion 3, avec un chiffre
+1. Quatre gares dominent : Saint-Lazare (21,4 millions de validations d'avril à juin), Gare du Nord (17,0 millions), Châtelet (13,6 millions) et Gare de Lyon (13,3 millions).
+2. La fréquentation baisse le week-end : 7,27 millions de validations par jour en moyenne en semaine, 5,37 millions le samedi (-26 %) et 4,06 millions les dimanches et fériés (-44 %).
+3. Les gares ne réagissent pas toutes pareil le samedi : La Défense perd 41 % de ses validations par rapport à la semaine, alors que Châtelet en gagne 11 %. C'est probablement lié aux bureaux d'un côté, aux commerces et aux loisirs de l'autre.
 
 ## Données
 
